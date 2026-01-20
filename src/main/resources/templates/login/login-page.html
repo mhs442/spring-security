@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org"
+      class="loading" data-textdirection="ltr">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div class="content">
+    <form class="login-form" method="post" action="/login">
+        <h2>Please sign in</h2>
+        <p>
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" placeholder="email" required autofocus>
+        </p>
+        <p>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="password" required>
+        </p>
+        <button type="submit" class="primary">로그인</button>
+    </form>
+</div>
+</body>
+</html>
